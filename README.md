@@ -13,10 +13,3 @@ Following files are applied as default for all public repositories.
 ## Organization profile
 
 [profile/README.md](profile/README.md) is the organization profile shown at [https://github.com/aileron-gateway](https://github.com/aileron-gateway).
-
-## References
-
-- [Building communities documentation](https://docs.github.com/en/communities)
-- [Setting up and managing your GitHub profile](https://docs.github.com/en/account-and-profile/setting-up-and-managing-your-github-profile)
-- [Creating a default community health file](https://docs.github.com/en/communities/setting-up-your-project-for-healthy-contributions/creating-a-default-community-health-file)
-- [Reusing workflows](https://docs.github.com/en/actions/sharing-automations/reusing-workflows)

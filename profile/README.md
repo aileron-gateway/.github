@@ -1,6 +1,6 @@
 <div align="center">
 
-![AILERON Gateway Logo](../logos/logo-light-aileron-gateway.svg)
+![AILERON Gateway Logo](./logo-light-aileron-gateway.svg)
 
 **AILERON Gateway — secure, high-performance API Gateway for cloud-native enterprise systems.**
 
